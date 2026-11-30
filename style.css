@@ -1,0 +1,49 @@
+/*
+Theme Name: AI Assisted Starter Theme
+Author: Student
+Description: A simple WordPress theme with AI-generated homepage content.
+Version: 1.0
+*/
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #222;
+}
+
+.site-header {
+    background: #243b55;
+    color: white;
+    padding: 22px 8%;
+}
+
+.site-header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.hero {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 35px 25px;
+    text-align: center;
+    background: white;
+    border-radius: 8px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
